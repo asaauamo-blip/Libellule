@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Aesthetic Padlet</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: url("https://images.unsplash.com/photo-1520975916090-3105956dac38") no-repeat center/cover;
+  background-attachment: fixed;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.55);
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 34px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #ccc;
+}
+
+/* SLIDE */
+.section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* CARD */
+.card {
+  width: 90%;
+  max-width: 800px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(14px);
+  border-radius: 30px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h2 {
+  color: #ffd6ff;
+}
+
+.card p {
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.2);
+  font-size: 12px;
+}
+
+/* GRID CATALOG */
+.grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item {
+  width: 160px;
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.item img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 6px;
+  border: none;
+  border-radius: 12px;
+  background: #ff9ecb;
+  color: white;
+  font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+  <h1>🌸 MY AESTHETIC PADLET</h1>
+  <p>Lesson Plan + Catalog Style Web</p>
+</header>
+
+<!-- SLIDE 1 -->
+<div class="section">
+  <div class="card">
+    <h2>📚 Opening</h2>
+    <p>Guru membuka pembelajaran dengan salam, absensi, dan motivasi singkat.</p>
+    <span class="tag">Lesson Plan</span>
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="section">
+  <div class="card">
+    <h2>📖 Main Activity</h2>
+    <p>Penjelasan materi inti + diskusi + praktik siswa.</p>
+    <span class="tag">Learning</span>
+  </div>
+</div>
+
+<!-- SLIDE 3 (CATALOG STYLE) -->
+<div class="section">
+  <div class="card">
+    <h2>🛍 Catalog</h2>
+
+    <div class="grid">
+
+      <div class="item">
+        <img src="https://via.placeholder.com/150">
+        <p>Item A</p>
+        <button>Order</button>
+      </div>
+
+      <div class="item">
+        <img src="https://via.placeholder.com/150">
+        <p>Item B</p>
+        <button>Order</button>
+      </div>
+
+      <div class="item">
+        <img src="https://via.placeholder.com/150">
+        <p>Item C</p>
+        <button>Order</button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="section">
+  <div class="card">
+    <h2>✨ Closing</h2>
+    <p>Refleksi + kesimpulan pembelajaran.</p>
+    <span class="tag">End</span>
+  </div>
+</div>
+
+</div>
+
+</body>
+</html>
